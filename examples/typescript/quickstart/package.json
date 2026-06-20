@@ -11,12 +11,12 @@
   },
   "main": "dist/index.js",
   "dependencies": {
-    "@coinbase/cdp-sdk": "^1.40.1",
+    "@coinbase/cdp-sdk": "^1.51.2",
     "viem": "^2.31.0"
   },
   "devDependencies": {
     "@types/node": "^22.15.30",
-    "tsx": "^4.19.4",
+    "tsx": "^4.22.4",
     "typescript": "^5.4.0"
   }
 }
